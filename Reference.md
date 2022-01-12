@@ -7,3 +7,6 @@
 * window: https://developer.mozilla.org/ko/docs/Web/API/Window
 * document: https://developer.mozilla.org/ko/docs/Web/API/Window
 
+# 유효성 검사 로직 구현
+* 정규 표현식: https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/Regular_Expressions
+* regexr: https://regexr.com/
