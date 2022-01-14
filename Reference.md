@@ -12,7 +12,7 @@
 * regexr: https://regexr.com/
 
 # 입력 확인 모달 창
-* <dialog>: 대화 상자 요소: https://developer.mozilla.org/ko/docs/Web/HTML/Element/dialog
+* \<dialog>: 대화 상자 요소: https://developer.mozilla.org/ko/docs/Web/HTML/Element/dialog
 * HTMLDialogElement: https://developer.mozilla.org/en-US/docs/Web/API/HTMLDialogElement
 * Window.alert(): https://developer.mozilla.org/en-US/docs/Web/API/Window/alert
 * 참 같은 값: https://developer.mozilla.org/ko/docs/Glossary/Truthy
