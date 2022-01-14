@@ -18,4 +18,5 @@
 * 참 같은 값: https://developer.mozilla.org/ko/docs/Glossary/Truthy
 
 # 폰트 사이즈 조절 버튼
+* CSS 값과 단위: https://developer.mozilla.org/ko/docs/Learn/CSS/Building_blocks/Values_and_units
 * rem: https://developer.mozilla.org/ko/docs/Web/CSS/font-size#rems
