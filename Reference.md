@@ -10,3 +10,12 @@
 # 유효성 검사 로직 구현
 * 정규 표현식: https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/Regular_Expressions
 * regexr: https://regexr.com/
+
+# 입력 확인 모달 창
+* <dialog>: 대화 상자 요소: https://developer.mozilla.org/ko/docs/Web/HTML/Element/dialog
+* HTMLDialogElement: https://developer.mozilla.org/en-US/docs/Web/API/HTMLDialogElement
+* Window.alert(): https://developer.mozilla.org/en-US/docs/Web/API/Window/alert
+* 참 같은 값: https://developer.mozilla.org/ko/docs/Glossary/Truthy
+
+# 폰트 사이즈 조절 버튼
+* rem: https://developer.mozilla.org/ko/docs/Web/CSS/font-size#rems
